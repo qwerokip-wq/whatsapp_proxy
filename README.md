@@ -23,7 +23,7 @@
 
 ```bash
 # Клонирование репозитория
-git clone https://github.com/<ваш-username>/whatsapp_proxy.git
+git clone https://github.com/qwerokip-wq/whatsapp_proxy.git
 cd whatsapp_proxy
 
 # Запуск
